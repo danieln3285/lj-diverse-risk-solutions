@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | LJ Diverse Risk Solutions</title>
+  <meta name="description" content="Talk to an advisor at LJ Diverse Risk Solutions in New Jersey. Bilingual service in English and Español. Call (201) 325-1786.">
+  <link rel="canonical" href="https://ljdiverserisksolutions.com/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Us | LJ Diverse Risk Solutions">
+  <meta property="og:description" content="Let’s talk about your business. Call (201) 325-1786 or email jmedina@ljdiverserisksolutions.com.">
+  <meta property="og:url" content="https://ljdiverserisksolutions.com/contact.html">
+
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact" data-meta-title="meta.contactTitle" data-meta-desc="meta.contactDesc">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-section page-section--white" aria-labelledby="contact-heading">
+      <div class="container split-form-grid">
+        <!-- Left Column: Direct Contact Details & Photo -->
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">CONTACT US</p>
+          <h1 class="page-title" id="contact-heading" data-i18n="contact.headline">
+            Let’s talk about your business.
+          </h1>
+          <p class="lead" data-i18n="contact.subtext">
+            Have a question about insurance? We’re here to help.
+          </p>
+
+          <div class="contact-details">
+            <div>
+              <span class="contact-detail__label" data-i18n="contact.callLabel">CALL US</span>
+              <a class="contact-detail__value" href="tel:+12013251786">(201) 325-1786</a>
+            </div>
+
+            <div>
+              <span class="contact-detail__label" data-i18n="contact.emailLabel">EMAIL</span>
+              <a class="contact-detail__value" href="mailto:jmedina@ljdiverserisksolutions.com">
+                jmedina@ljdiverserisksolutions.com
+              </a>
+            </div>
+
+            <div>
+              <span class="contact-detail__label" data-i18n="contact.bilingualLabel">BILINGUAL SERVICE</span>
+              <span class="contact-detail__value" data-i18n="contact.bilingualValue">English &amp; Español</span>
+            </div>
+          </div>
+
+          <div class="photo-frame contact-aside__media">
+            <img
+              src="images/contact-advisor.jpg"
+              alt="Friendly insurance advisor smiling while talking with a business owner"
+              data-i18n-alt="contact.photoAlt"
+              width="732"
+              height="281"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Form (Preview Mode — Ready for Formspree / Web3Forms) -->
+        <div class="form-panel">
+          <!--
+            TO CONNECT LIVE SUBMISSIONS LATER:
+            - Formspree: set action="https://formspree.io/f/YOUR_FORM_ID" method="POST" and remove data-preview-form.
+            - Web3Forms: set action="https://api.web3forms.com/submit" method="POST",
+              add <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">, and remove data-preview-form.
+          -->
+          <form
+            id="contact-form"
+            action="#"
+            method="POST"
+            novalidate
+            data-preview-form
+            data-confirmation-id="contact-confirmation"
+          >
+            <div class="form-grid">
+              <div class="field">
+                <label for="contact-name">
+                  <span data-i18n="contact.fullName">Full name</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="full_name"
+                  autocomplete="name"
+                  required
+                  placeholder="Your name"
+                  data-i18n-placeholder="contact.fullNamePlaceholder"
+                  data-error="contact-name-error"
+                >
+                <div id="contact-name-error" class="error-msg" data-i18n="validation.required">
+                  Please fill out this required field.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-business" data-i18n="contact.businessName">Business name</label>
+                <input
+                  type="text"
+                  id="contact-business"
+                  name="business_name"
+                  autocomplete="organization"
+                  placeholder="Business name"
+                  data-i18n-placeholder="contact.businessNamePlaceholder"
+                >
+              </div>
+
+              <div class="field">
+                <label for="contact-email">
+                  <span data-i18n="contact.email">Email</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@example.com"
+                  data-i18n-placeholder="contact.emailPlaceholder"
+                  data-error="contact-email-error"
+                >
+                <div id="contact-email-error" class="error-msg" data-i18n="validation.email">
+                  Please enter a valid email address (for example, you@example.com).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-phone" data-i18n="contact.phone">Phone</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="Phone number"
+                  data-i18n-placeholder="contact.phonePlaceholder"
+                >
+              </div>
+
+              <div class="field field--full">
+                <label for="contact-message">
+                  <span data-i18n="contact.message">How can we help?</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Tell us how we can help."
+                  data-i18n-placeholder="contact.messagePlaceholder"
+                  data-error="contact-message-error"
+                ></textarea>
+                <div id="contact-message-error" class="error-msg" data-i18n="validation.required">
+                  Please fill out this required field.
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.submit">
+                Send message
+              </button>
+              <p class="form-note" data-i18n="contact.previewNote">
+                Design preview only. This form does not send live messages yet.
+              </p>
+            </div>
+
+            <div
+              id="contact-confirmation"
+              class="form-confirmation"
+              role="status"
+              aria-live="polite"
+              tabindex="-1"
+              hidden
+            >
+              <p class="form-confirmation__title" data-i18n="contact.confirmTitle">Form preview received</p>
+              <p>
+                <span data-i18n="contact.confirmPrefix">Form preview only — live submission coming soon. You can reach us right now at </span>
+                <a href="tel:+12013251786">(201) 325-1786</a>
+                <span data-i18n="contact.confirmOr"> or </span>
+                <a href="mailto:jmedina@ljdiverserisksolutions.com">jmedina@ljdiverserisksolutions.com</a><span data-i18n="contact.confirmSuffix">.</span>
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

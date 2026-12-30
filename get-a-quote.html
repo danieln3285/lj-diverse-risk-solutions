@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Quote | LJ Diverse Risk Solutions</title>
+  <meta name="description" content="Request a commercial insurance quote from LJ Diverse Risk Solutions in New Jersey.">
+  <link rel="canonical" href="https://ljdiverserisksolutions.com/get-a-quote.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Get a Quote | LJ Diverse Risk Solutions">
+  <meta property="og:description" content="Tell us a little about your business and what you need. Request a commercial insurance quote in New Jersey.">
+  <meta property="og:url" content="https://ljdiverserisksolutions.com/get-a-quote.html">
+
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="quote" data-meta-title="meta.quoteTitle" data-meta-desc="meta.quoteDesc">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-section page-section--white" aria-labelledby="quote-heading">
+      <div class="container split-form-grid">
+        <!-- Left Column: Intro Copy & Contractor Photo -->
+        <div>
+          <p class="eyebrow" data-i18n="quote.eyebrow">GET A QUOTE</p>
+          <h1 class="page-title" id="quote-heading" data-i18n="quote.headline">
+            Let’s find the right coverage.
+          </h1>
+          <p class="lead" data-i18n="quote.subtext">
+            Tell us a little about your business and what you need. Our team can follow up to learn more about your operations and discuss available options.
+          </p>
+
+          <div class="photo-frame quote-aside__media">
+            <img
+              src="images/quote-contractor.jpg"
+              alt="Contractor in a hard hat reviewing a clipboard with an insurance advisor"
+              data-i18n-alt="quote.photoAlt"
+              width="663"
+              height="353"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+        </div>
+
+        <!-- Right Column: Quote Form (Preview Mode — Ready for Formspree / Web3Forms) -->
+        <div class="form-panel">
+          <!--
+            TO CONNECT LIVE SUBMISSIONS LATER:
+            - Formspree: set action="https://formspree.io/f/YOUR_FORM_ID" method="POST" and remove data-preview-form.
+            - Web3Forms: set action="https://api.web3forms.com/submit" method="POST",
+              add <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">, and remove data-preview-form.
+          -->
+          <form
+            id="quote-form"
+            action="#"
+            method="POST"
+            novalidate
+            data-preview-form
+            data-confirmation-id="quote-confirmation"
+          >
+            <div class="form-grid">
+              <div class="field">
+                <label for="quote-name">
+                  <span data-i18n="quote.fullName">Full name</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="quote-name"
+                  name="full_name"
+                  autocomplete="name"
+                  required
+                  placeholder="Your name"
+                  data-i18n-placeholder="quote.fullNamePlaceholder"
+                  data-error="quote-name-error"
+                >
+                <div id="quote-name-error" class="error-msg" data-i18n="validation.required">
+                  Please fill out this required field.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="quote-business">
+                  <span data-i18n="quote.businessName">Business name</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="quote-business"
+                  name="business_name"
+                  autocomplete="organization"
+                  required
+                  placeholder="Business name"
+                  data-i18n-placeholder="quote.businessNamePlaceholder"
+                  data-error="quote-business-error"
+                >
+                <div id="quote-business-error" class="error-msg" data-i18n="validation.required">
+                  Please fill out this required field.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="quote-email">
+                  <span data-i18n="quote.email">Email</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="quote-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@example.com"
+                  data-i18n-placeholder="quote.emailPlaceholder"
+                  data-error="quote-email-error"
+                >
+                <div id="quote-email-error" class="error-msg" data-i18n="validation.email">
+                  Please enter a valid email address (for example, you@example.com).
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="quote-phone">
+                  <span data-i18n="quote.phone">Phone</span>
+                  <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="quote-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                  placeholder="Phone number"
+                  data-i18n-placeholder="quote.phonePlaceholder"
+                  data-error="quote-phone-error"
+                >
+                <div id="quote-phone-error" class="error-msg" data-i18n="validation.required">
+                  Please fill out this required field.
+                </div>
+              </div>
+
+              <div class="form-grid__pair-weighted">
+                <div class="field">
+                  <label for="quote-state" data-i18n="quote.state">State</label>
+                  <input
+                    type="text"
+                    id="quote-state"
+                    name="state"
+                    autocomplete="address-level1"
+                    value="New Jersey"
+                    placeholder="New Jersey"
+                    data-i18n-placeholder="quote.statePlaceholder"
+                  >
+                </div>
+
+                <div class="field">
+                  <label for="quote-industry" data-i18n="quote.industry">Industry</label>
+                  <select id="quote-industry" name="industry" data-error="quote-industry-error">
+                    <option value="" data-i18n="quote.industryPlaceholder">Select your industry</option>
+                    <option value="contractors" data-i18n="industries.items.contractors.title">Contractors &amp; trades</option>
+                    <option value="trucking" data-i18n="industries.items.trucking.title">Trucking &amp; transportation</option>
+                    <option value="restaurants" data-i18n="industries.items.restaurants.title">Restaurants &amp; hospitality</option>
+                    <option value="retail" data-i18n="industries.items.retail.title">Retail &amp; wholesale</option>
+                    <option value="real-estate" data-i18n="industries.items.real-estate.title">Real estate &amp; property owners</option>
+                    <option value="professional" data-i18n="industries.items.professional.title">Professional services</option>
+                    <option value="other" data-i18n="quote.industryOther">Other</option>
+                  </select>
+                  <div id="quote-industry-error" class="error-msg" data-i18n="validation.select">
+                    Please select an option from the list.
+                  </div>
+                </div>
+              </div>
+
+              <div class="field field--full">
+                <label for="quote-coverage" data-i18n="quote.coverage">Coverage needed</label>
+                <select id="quote-coverage" name="coverage_needed" data-error="quote-coverage-error">
+                  <option value="" data-i18n="quote.coveragePlaceholder">Select coverage</option>
+                  <option value="general-liability" data-i18n="solutions.items.general-liability.title">General liability</option>
+                  <option value="workers-compensation" data-i18n="solutions.items.workers-compensation.title">Workers’ compensation</option>
+                  <option value="commercial-auto" data-i18n="solutions.items.commercial-auto.title">Commercial auto</option>
+                  <option value="commercial-property" data-i18n="solutions.items.commercial-property.title">Commercial property</option>
+                  <option value="builders-risk" data-i18n="solutions.items.builders-risk.title">Builders risk</option>
+                  <option value="umbrella-excess" data-i18n="solutions.items.umbrella-excess.title">Umbrella &amp; excess</option>
+                  <option value="multiple" data-i18n="quote.coverageMultiple">Multiple / Not sure yet</option>
+                </select>
+                <div id="quote-coverage-error" class="error-msg" data-i18n="validation.select">
+                  Please select an option from the list.
+                </div>
+              </div>
+
+              <div class="field field--full">
+                <label for="quote-details" data-i18n="quote.details">Additional details</label>
+                <textarea
+                  id="quote-details"
+                  name="additional_details"
+                  rows="4"
+                  placeholder="Anything else we should know?"
+                  data-i18n-placeholder="quote.detailsPlaceholder"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--full" data-i18n="quote.submit">
+                Request a quote
+              </button>
+              <p class="form-note" data-i18n="quote.previewNote">
+                Design preview only. This form does not submit a live quote request yet.
+              </p>
+            </div>
+
+            <div
+              id="quote-confirmation"
+              class="form-confirmation"
+              role="status"
+              aria-live="polite"
+              tabindex="-1"
+              hidden
+            >
+              <p class="form-confirmation__title" data-i18n="quote.confirmTitle">Quote preview received</p>
+              <p>
+                <span data-i18n="quote.confirmPrefix">Form preview only — live submission coming soon. You can reach us right now at </span>
+                <a href="tel:+12013251786">(201) 325-1786</a>
+                <span data-i18n="quote.confirmOr"> or </span>
+                <a href="mailto:jmedina@ljdiverserisksolutions.com">jmedina@ljdiverserisksolutions.com</a><span data-i18n="quote.confirmSuffix">.</span>
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
