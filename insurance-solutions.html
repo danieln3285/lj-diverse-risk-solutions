@@ -41,97 +41,217 @@
           Select any coverage below to see what it protects.
         </p>
 
-        <!-- Open Editorial List (No Boxes, No Cards, No Shadows, No Icons) -->
+        <!-- Open Editorial List with Inline Exclusive Dropdowns (No Boxes, No Shadows, No Icons) -->
         <div class="coverage-directory">
-          <button type="button" class="coverage-row" id="coverage-general-liability" data-modal-type="coverage" data-modal-id="general-liability">
-            <span class="coverage-row__num" aria-hidden="true">01</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.general-liability.title">General liability</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.general-liability.short">
-                Third-party injury and property damage protection.
+          <!-- 01 — General liability -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-general-liability">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">01</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.general-liability.title">General liability</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.general-liability.short">
+                  Third-party injury and property damage protection.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.general-liability.detail">
+                Commercial general liability helps protect your business if a customer, visitor, or third party claims bodily injury, property damage, or personal and advertising injury connected to your operations. It is the foundational policy most landlords, general contractors, and commercial clients require before you begin work.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.general-liability.bullets.0">Slip-and-fall injuries involving customers or jobsite visitors</li>
+                <li data-i18n="solutions.items.general-liability.bullets.1">Accidental damage to a client’s property during work</li>
+                <li data-i18n="solutions.items.general-liability.bullets.2">Certificates of insurance required for leases and contracts</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=general-liability">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
 
-          <button type="button" class="coverage-row" id="coverage-workers-compensation" data-modal-type="coverage" data-modal-id="workers-compensation">
-            <span class="coverage-row__num" aria-hidden="true">02</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.workers-compensation.title">Workers’ compensation</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.workers-compensation.short">
-                Support for qualifying workplace injuries and illnesses.
+          <!-- 02 — Workers’ compensation -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-workers-compensation">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">02</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.workers-compensation.title">Workers’ compensation</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.workers-compensation.short">
+                  Support for qualifying workplace injuries and illnesses.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.workers-compensation.detail">
+                Workers’ compensation helps cover medical bills and a portion of lost wages when an employee experiences a qualifying work-related injury or illness, while also helping shield your business from related employer liability claims. New Jersey law requires nearly every business with employees to maintain active coverage.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.workers-compensation.bullets.0">Medical treatment and rehabilitation for on-the-job injuries</li>
+                <li data-i18n="solutions.items.workers-compensation.bullets.1">Wage replacement benefits during qualifying recovery periods</li>
+                <li data-i18n="solutions.items.workers-compensation.bullets.2">State compliance for New Jersey crews, staff, and payroll audits</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=workers-compensation">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
 
-          <button type="button" class="coverage-row" id="coverage-commercial-auto" data-modal-type="coverage" data-modal-id="commercial-auto">
-            <span class="coverage-row__num" aria-hidden="true">03</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.commercial-auto.title">Commercial auto</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.commercial-auto.short">
-                Coverage for work vans, trucks, and business vehicles.
+          <!-- 03 — Commercial auto -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-commercial-auto">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">03</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.commercial-auto.title">Commercial auto</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.commercial-auto.short">
+                  Coverage for work vans, trucks, and business vehicles.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.commercial-auto.detail">
+                Commercial auto insurance helps protect your business vehicles and drivers against liability claims and physical damage resulting from accidents on the road. Personal auto policies typically exclude business use, making dedicated commercial coverage essential for work vans, pickups, and fleets.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.commercial-auto.bullets.0">Liability and collision protection for titled vans, pickups, and box trucks</li>
+                <li data-i18n="solutions.items.commercial-auto.bullets.1">Hired and non-owned options when staff drive personal or rented vehicles</li>
+                <li data-i18n="solutions.items.commercial-auto.bullets.2">Higher liability limits commonly required by commercial job contracts</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=commercial-auto">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
 
-          <button type="button" class="coverage-row" id="coverage-commercial-property" data-modal-type="coverage" data-modal-id="commercial-property">
-            <span class="coverage-row__num" aria-hidden="true">04</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.commercial-property.title">Commercial property</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.commercial-property.short">
-                Protection for buildings, equipment, and inventory.
+          <!-- 04 — Commercial property -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-commercial-property">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">04</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.commercial-property.title">Commercial property</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.commercial-property.short">
+                  Protection for buildings, equipment, and inventory.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.commercial-property.detail">
+                Commercial property insurance helps pay to repair or replace your physical workspace, tools, furnishings, signage, and stock after covered events like fire, theft, vandalism, or certain storms. It supports both building owners and business tenants who have invested in build-outs and equipment.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.commercial-property.bullets.0">Owned buildings, storefronts, warehouses, and tenant improvements</li>
+                <li data-i18n="solutions.items.commercial-property.bullets.1">Machinery, office equipment, fixtures, and on-site inventory</li>
+                <li data-i18n="solutions.items.commercial-property.bullets.2">Optional business income protection if a covered loss pauses operations</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=commercial-property">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
 
-          <button type="button" class="coverage-row" id="coverage-builders-risk" data-modal-type="coverage" data-modal-id="builders-risk">
-            <span class="coverage-row__num" aria-hidden="true">05</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.builders-risk.title">Builders risk</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.builders-risk.short">
-                Coverage for active construction and renovation projects.
+          <!-- 05 — Builders risk -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-builders-risk">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">05</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.builders-risk.title">Builders risk</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.builders-risk.short">
+                  Coverage for active construction and renovation projects.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.builders-risk.detail">
+                Builders risk is specialized course-of-construction property coverage that protects structures being built or renovated—along with eligible building materials on site or in transit. General contractors, developers, and property owners typically put this policy in place before work begins.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.builders-risk.bullets.0">Ground-up residential or commercial builds and major renovations</li>
+                <li data-i18n="solutions.items.builders-risk.bullets.1">Protection against fire, wind, theft, and vandalism during construction</li>
+                <li data-i18n="solutions.items.builders-risk.bullets.2">Coverage for framing, fixtures, and staged materials prior to completion</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=builders-risk">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
 
-          <button type="button" class="coverage-row" id="coverage-umbrella-excess" data-modal-type="coverage" data-modal-id="umbrella-excess">
-            <span class="coverage-row__num" aria-hidden="true">06</span>
-            <span class="coverage-row__copy">
-              <span class="coverage-row__title" data-i18n="solutions.items.umbrella-excess.title">Umbrella &amp; excess</span>
-              <span class="coverage-row__desc" data-i18n="solutions.items.umbrella-excess.short">
-                Extra liability limits above your primary policies.
+          <!-- 06 — Umbrella & excess -->
+          <details class="coverage-row" name="coverage-accordion" id="coverage-umbrella-excess">
+            <summary class="coverage-row__trigger">
+              <span class="coverage-row__num" aria-hidden="true">06</span>
+              <span class="coverage-row__copy">
+                <span class="coverage-row__title" data-i18n="solutions.items.umbrella-excess.title">Umbrella &amp; excess</span>
+                <span class="coverage-row__desc" data-i18n="solutions.items.umbrella-excess.short">
+                  Extra liability limits above your primary policies.
+                </span>
               </span>
-            </span>
-            <span class="coverage-row__plus" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                <path d="M9 3.25v11.5M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </button>
+              <span class="coverage-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="coverage-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="coverage-row__panel">
+              <p class="coverage-row__detail" data-i18n="solutions.items.umbrella-excess.detail">
+                Commercial umbrella and excess liability policies add an extra layer of protection when a serious claim or lawsuit exceeds the limits of your primary general liability, commercial auto, or employer’s liability coverage. It is an efficient way to protect business assets and satisfy higher contract thresholds.
+              </p>
+              <ul class="coverage-row__bullets">
+                <li data-i18n="solutions.items.umbrella-excess.bullets.0">Additional $1M+ liability limits over underlying commercial policies</li>
+                <li data-i18n="solutions.items.umbrella-excess.bullets.1">Meets higher limit requirements for commercial leases and GC contracts</li>
+                <li data-i18n="solutions.items.umbrella-excess.bullets.2">Added balance-sheet protection for fleets, jobsites, and high foot traffic</li>
+              </ul>
+              <div class="coverage-row__actions">
+                <a class="btn btn--primary coverage-row__cta" href="get-a-quote.html?coverage=umbrella-excess">
+                  <span data-i18n="solutions.modalQuoteBtn">Get a Quote</span>
+                  <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                </a>
+              </div>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -198,41 +318,6 @@
       </div>
     </section>
   </main>
-
-  <!-- Minimal Editorial Modal Dialog (closedby="any" + Safari fallback in js/main.js) -->
-  <dialog id="detail-modal" class="detail-modal detail-modal--editorial" closedby="any" aria-labelledby="modal-title">
-    <div class="editorial-modal__header">
-      <div>
-        <span class="editorial-modal__num" id="modal-num" aria-hidden="true">01</span>
-        <h1 class="editorial-modal__title" id="modal-title"></h1>
-      </div>
-      <form method="dialog">
-        <button
-          type="submit"
-          class="editorial-modal__close"
-          autofocus
-          data-i18n-aria="common.closeModal"
-          aria-label="Close"
-        >
-          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-            <path d="M4.25 4.25l9.5 9.5M13.75 4.25l-9.5 9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </button>
-      </form>
-    </div>
-
-    <div class="editorial-modal__body">
-      <p class="editorial-modal__text" id="modal-body"></p>
-      <ul class="editorial-modal__bullets" id="modal-bullets"></ul>
-    </div>
-
-    <div class="editorial-modal__footer">
-      <a id="modal-quote-link" class="btn btn--primary editorial-modal__cta" href="get-a-quote.html">
-        <span id="modal-quote-label" data-i18n="solutions.modalQuoteBtn">Get a quote</span>
-        <span class="btn__arrow" aria-hidden="true">&#8594;</span>
-      </a>
-    </div>
-  </dialog>
 
   <footer class="site-footer" id="site-footer"></footer>
 

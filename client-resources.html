@@ -24,69 +24,196 @@
   <header class="site-header" id="site-header"></header>
 
   <main id="main-content">
-    <section class="page-section page-section--white" aria-labelledby="resources-heading">
+    <!-- 1. Crisp White Open Action Guides (01–03 Exclusive Hairline Accordions) -->
+    <section class="resources-editorial" aria-labelledby="resources-heading">
       <div class="container">
-        <div class="page-intro">
-          <h1 class="page-title page-title--compact" id="resources-heading" data-i18n="resources.headline">
+        <header class="resources-header">
+          <p class="resources-header__eyebrow" data-i18n="resources.eyebrow">CLIENT RESOURCES</p>
+          <h1 class="resources-header__title" id="resources-heading" data-i18n="resources.headline">
             How can we help?
           </h1>
-          <p class="lead" data-i18n="resources.subtext">
-            Already a client? Reach out for assistance with your policy.
+          <p class="resources-header__subtext" data-i18n="resources.subtext">
+            Already a client? Select what you need below to see what to have ready or reach our team directly.
+          </p>
+        </header>
+
+        <div class="resources-directory">
+          <!-- 01 — Request a certificate of insurance -->
+          <details class="resource-row" name="resource-accordion" id="resource-coi">
+            <summary class="resource-row__trigger">
+              <span class="resource-row__num" aria-hidden="true">01</span>
+              <span class="resource-row__copy">
+                <span class="resource-row__title" data-i18n="resources.row1Title">Request a certificate of insurance</span>
+                <span class="resource-row__preview" data-i18n="resources.row1Desc">
+                  Let us know what your customer, landlord, or contract requires.
+                </span>
+              </span>
+              <span class="resource-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="resource-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="resource-row__panel">
+              <div class="resource-row__panel-inner">
+                <p class="resource-row__list-label" data-i18n="resources.row1ListLabel">What to have ready for fast turnaround</p>
+                <ul class="resource-row__bullets">
+                  <li data-i18n="resources.row1Bullet1">Certificate holder’s legal name and address</li>
+                  <li data-i18n="resources.row1Bullet2">Any contract wording required (such as Additional Insured or Waiver of Subrogation)</li>
+                  <li data-i18n="resources.row1Bullet3">Coverage types needed</li>
+                  <li data-i18n="resources.row1Bullet4">Email or recipient where the certificate should be sent</li>
+                </ul>
+                <div class="resource-row__actions">
+                  <a class="btn btn--primary resource-row__cta" href="contact.html?topic=coi">
+                    <span data-i18n="resources.row1Cta">Request a COI</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 02 — Report a claim -->
+          <details class="resource-row" name="resource-accordion" id="resource-claim">
+            <summary class="resource-row__trigger">
+              <span class="resource-row__num" aria-hidden="true">02</span>
+              <span class="resource-row__copy">
+                <span class="resource-row__title" data-i18n="resources.row2Title">Report a claim</span>
+                <span class="resource-row__preview" data-i18n="resources.row2Desc">
+                  Get guidance on contacting your carrier and reporting a claim.
+                </span>
+              </span>
+              <span class="resource-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="resource-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="resource-row__panel">
+              <div class="resource-row__panel-inner">
+                <p class="resource-row__list-label" data-i18n="resources.row2ListLabel">Immediate steps to take</p>
+                <ul class="resource-row__bullets">
+                  <li data-i18n="resources.row2Bullet1">Make sure everyone is safe and call 911 if needed</li>
+                  <li data-i18n="resources.row2Bullet2">Take clear photos of the scene, vehicles, or property damage</li>
+                  <li data-i18n="resources.row2Bullet3">Save the police report number and contact info for anyone involved</li>
+                  <li data-i18n="resources.row2Bullet4">Call our office so we can guide you through reporting to your carrier</li>
+                </ul>
+                <div class="resource-row__actions">
+                  <a class="btn btn--primary resource-row__cta" href="tel:+12013251786" data-i18n="resources.row2Cta">
+                    Call (201) 325-1786
+                  </a>
+                  <a class="resource-row__secondary-link" href="contact.html?topic=claim">
+                    <span data-i18n="resources.row2Secondary">Or send details online</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 03 — Request a policy change -->
+          <details class="resource-row" name="resource-accordion" id="resource-policy-change">
+            <summary class="resource-row__trigger">
+              <span class="resource-row__num" aria-hidden="true">03</span>
+              <span class="resource-row__copy">
+                <span class="resource-row__title" data-i18n="resources.row3Title">Request a policy change</span>
+                <span class="resource-row__preview" data-i18n="resources.row3Desc">
+                  Add a vehicle, update your details, or discuss coverage changes.
+                </span>
+              </span>
+              <span class="resource-row__toggle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path class="resource-row__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="resource-row__panel">
+              <div class="resource-row__panel-inner">
+                <p class="resource-row__list-label" data-i18n="resources.row3ListLabel">Details that speed up updates</p>
+                <ul class="resource-row__bullets">
+                  <li data-i18n="resources.row3Bullet1">Adding a vehicle or driver (VIN and driver’s license)</li>
+                  <li data-i18n="resources.row3Bullet2">Adding new equipment, tools, or a job location</li>
+                  <li data-i18n="resources.row3Bullet3">Updating business address, payroll, or contact details</li>
+                </ul>
+                <p class="resource-row__note" data-i18n="resources.row3Note">
+                  Coverage changes are not active until confirmed in writing by your advisor or carrier.
+                </p>
+                <div class="resource-row__actions">
+                  <a class="btn btn--primary resource-row__cta" href="contact.html?topic=policy-change">
+                    <span data-i18n="resources.row3Cta">Request a policy change</span>
+                    <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Warm Cream "Good to Know" Client Basics (2-Column Editorial Split) -->
+    <section class="solutions-faq" aria-labelledby="resources-basics-heading">
+      <div class="container solutions-faq__grid">
+        <header class="solutions-faq__intro">
+          <p class="solutions-faq__eyebrow" data-i18n="resources.basicsEyebrow">GOOD TO KNOW</p>
+          <h2 class="solutions-faq__title" id="resources-basics-heading" data-i18n="resources.basicsTitle">
+            Everyday policy basics.
+          </h2>
+          <p class="solutions-faq__subtext" data-i18n="resources.basicsSubtext">
+            Quick reminders to help you stay ahead of contracts, renewals, and policy audits.
+          </p>
+        </header>
+
+        <dl class="faq-list">
+          <div class="faq-item">
+            <dt class="faq-item__q" data-i18n="resources.basic1Q">COI terms in plain English</dt>
+            <dd class="faq-item__a" data-i18n="resources.basic1A">
+              A standard Certificate of Insurance (COI) simply shows proof of your active policies, while Additional Insured extends coverage to a client or landlord for work you perform. A Waiver of Subrogation prevents your insurer from seeking reimbursement from that party if a covered claim occurs.
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt class="faq-item__q" data-i18n="resources.basic2Q">Annual renewal and audit prep</dt>
+            <dd class="faq-item__a" data-i18n="resources.basic2A">
+              Before your renewal or annual audit, review any new vehicles, equipment, payroll or revenue changes, and subcontractor records from the past year. Sharing updates early helps prevent unexpected audit bills and keeps your limits aligned with how your business actually runs.
+            </dd>
+          </div>
+
+          <div class="faq-item">
+            <dt class="faq-item__q" data-i18n="resources.basic3Q">Keeping subcontractor COIs on file</dt>
+            <dd class="faq-item__a" data-i18n="resources.basic3A">
+              Always collect an active Certificate of Insurance showing General Liability and Workers’ Compensation before a subcontractor starts work. Without valid certificates on file, your carrier can treat uninsured subcontractors as your own payroll at audit time.
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 3. Deep Navy Closing Banner -->
+    <section class="cta-banner" aria-labelledby="resources-cta-heading">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__copy">
+          <h2 class="cta-banner__title" id="resources-cta-heading" data-i18n="resources.calloutTitle">
+            Need help on a job site today?
+          </h2>
+          <p class="cta-banner__subtext" data-i18n="resources.calloutSubtext">
+            Call our team directly or email your contract requirements—in English or Español.
           </p>
         </div>
 
-        <div class="resources-grid">
-          <!-- 3 Clickable Rows linking to Contact with auto-prefilled topic -->
-          <div class="resources-list">
-            <a class="resource-card" id="resource-coi" href="contact.html?topic=coi">
-              <div>
-                <h2 class="resource-card__title" data-i18n="resources.row1Title">Request a certificate of insurance</h2>
-                <p class="resource-card__desc" data-i18n="resources.row1Desc">
-                  Let us know what your customer, landlord or contract requires.
-                </p>
-              </div>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-
-            <a class="resource-card" id="resource-claim" href="contact.html?topic=claim">
-              <div>
-                <h2 class="resource-card__title" data-i18n="resources.row2Title">Report a claim</h2>
-                <p class="resource-card__desc" data-i18n="resources.row2Desc">
-                  Get guidance on contacting your carrier and reporting a claim.
-                </p>
-              </div>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-
-            <a class="resource-card" id="resource-policy-change" href="contact.html?topic=policy-change">
-              <div>
-                <h2 class="resource-card__title" data-i18n="resources.row3Title">Request a policy change</h2>
-                <p class="resource-card__desc" data-i18n="resources.row3Desc">
-                  Add a vehicle, update your details or discuss coverage changes.
-                </p>
-              </div>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </div>
-
-          <!-- Advisor Photo + Direct Contact Line -->
-          <aside class="resources-aside">
-            <div class="photo-frame resources-aside__media">
-              <img
-                src="images/resources-advisor.jpg"
-                alt="Insurance advisor speaking with an existing client in an office"
-                data-i18n-alt="resources.photoAlt"
-                width="860"
-                height="388"
-                fetchpriority="high"
-                decoding="async"
-              >
-            </div>
-            <p class="resources-aside__caption">
-              <span data-i18n="resources.bottomPrompt">Questions about your coverage?</span>
-              <a class="inline-link" href="contact.html" data-i18n="resources.bottomLink">Contact us directly.</a>
-            </p>
-          </aside>
+        <div class="cta-banner__actions">
+          <a class="btn btn--gold" href="tel:+12013251786">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(201) 325-1786</span>
+          </a>
+          <a class="btn btn--outline-light" href="mailto:jmedina@ljdiverserisksolutions.com" data-i18n="resources.calloutEmailBtn">
+            Email our team
+          </a>
         </div>
       </div>
     </section>

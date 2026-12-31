@@ -24,166 +24,231 @@
   <header class="site-header" id="site-header"></header>
 
   <main id="main-content">
-    <section class="page-section page-section--white" aria-labelledby="industries-heading">
+    <!-- 1. Crisp White Editorial Industries Directory with Inline Dropdowns -->
+    <section class="industries-section" aria-labelledby="industries-heading">
       <div class="container">
-        <div class="page-intro">
-          <h1 class="page-title page-title--compact" id="industries-heading" data-i18n="industries.headline">
+        <header class="industries-header">
+          <p class="industries-header__eyebrow" data-i18n="industries.eyebrow">WHO WE SERVE</p>
+          <h1 class="industries-header__title" id="industries-heading" data-i18n="industries.headline">
             Built around your industry.
           </h1>
-          <p class="lead" data-i18n="industries.subtext">
+          <p class="industries-header__subtext" data-i18n="industries.subtext">
             From local trades to established companies, different businesses face different risks.
+          </p>
+        </header>
+
+        <div class="industries-grid">
+          <details class="industry-card" name="industry-accordion" id="industry-contractors">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-contractors.jpg"
+                  alt="Contractor in a hard hat cutting lumber at a wood-frame construction site"
+                  data-i18n-alt="industries.items.contractors.alt"
+                  width="490"
+                  height="250"
+                  fetchpriority="high"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.contractors.title">Contractors &amp; trades</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.contractors.detail">
+                Contractors and trade professionals face daily jobsite exposures—from third-party property damage and subcontractor requirements to injured crew members, work trucks, and tools in transit. Typical coverages we discuss include general liability, workers’ compensation, commercial auto, builders risk, inland marine for tools and equipment, and umbrella liability.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=contractors" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+
+          <details class="industry-card" name="industry-accordion" id="industry-trucking">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-trucking.jpg"
+                  alt="Commercial semi-truck traveling on a highway surrounded by trees"
+                  data-i18n-alt="industries.items.trucking.alt"
+                  width="489"
+                  height="250"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.trucking.title">Trucking &amp; transportation</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.trucking.detail">
+                Trucking and transportation operators navigate highway liability, cargo responsibility, vehicle downtime, and strict federal and state filing requirements. Typical coverages we discuss include commercial auto liability, physical damage, motor truck cargo, general liability, workers’ compensation, and excess liability.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=trucking" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+
+          <details class="industry-card" name="industry-accordion" id="industry-restaurants">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-restaurants.jpg"
+                  alt="Restaurant staff member setting tables in a warm dining room"
+                  data-i18n-alt="industries.items.restaurants.alt"
+                  width="490"
+                  height="250"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.restaurants.title">Restaurants &amp; hospitality</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.restaurants.detail">
+                Restaurants, cafes, and hospitality venues balance high guest foot traffic, kitchen fire hazards, food spoilage, delivery exposure, and busy staff teams. Typical coverages we discuss include general liability, commercial property, workers’ compensation, liquor liability where applicable, hired and non-owned auto, and business income protection.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=restaurants" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+
+          <details class="industry-card" name="industry-accordion" id="industry-retail">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-retail.jpg"
+                  alt="Retail business owner scanning an inventory package in a bright shop"
+                  data-i18n-alt="industries.items.retail.alt"
+                  width="490"
+                  height="242"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.retail.title">Retail &amp; wholesale</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.retail.detail">
+                Retailers and wholesalers face risks tied to storefront customer visits, inventory theft or fire loss, warehouse storage, and product-related claims. Typical coverages we discuss include general liability, commercial property for stock and fixtures, workers’ compensation, commercial auto for deliveries, and umbrella coverage.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=retail" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+
+          <details class="industry-card" name="industry-accordion" id="industry-real-estate">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-real-estate.jpg"
+                  alt="Modern multi-family brick and siding residential investment building"
+                  data-i18n-alt="industries.items.real-estate.alt"
+                  width="488"
+                  height="242"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.real-estate.title">Real estate &amp; property owners</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.real-estate.detail">
+                Landlords, investors, and commercial property owners need to safeguard physical buildings, rental income, and protection against tenant or visitor injury claims. Typical coverages we discuss include commercial property, general liability, loss of rental income, builders risk for renovations, and commercial umbrella limits.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=real-estate" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+
+          <details class="industry-card" name="industry-accordion" id="industry-professional">
+            <summary class="industry-card__trigger">
+              <span class="industry-card__media">
+                <img
+                  src="images/industry-professional.jpg"
+                  alt="Business advisor consulting with a client in a modern office"
+                  data-i18n-alt="industries.items.professional.alt"
+                  width="490"
+                  height="242"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </span>
+              <span class="industry-card__footer">
+                <span class="industry-card__title" data-i18n="industries.items.professional.title">Professional services</span>
+                <span class="industry-card__toggle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path class="industry-card__plus-v" d="M9 3.25v11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                    <path d="M3.25 9h11.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </span>
+            </summary>
+            <div class="industry-card__panel">
+              <p class="industry-card__desc" data-i18n="industries.items.professional.detail">
+                Consultants, offices, and service-based firms face exposures ranging from client disputes and data or cyber incidents to office equipment damage and visitor injuries. Typical coverages we discuss include general liability, business owners policies (BOP), workers’ compensation, commercial property, and professional or cyber options as needed.
+              </p>
+              <a class="btn btn--primary industry-card__cta" href="get-a-quote.html?industry=professional" data-i18n="common.getAQuoteTitleCase">Get a Quote</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Full-Width Deep-Navy Call-to-Action Banner (Matching Home & Insurance Solutions) -->
+    <section class="cta-banner" aria-labelledby="industries-cta-heading">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__copy">
+          <h2 class="cta-banner__title" id="industries-cta-heading" data-i18n="industries.calloutTitle">
+            Don’t see your industry listed?
+          </h2>
+          <p class="cta-banner__subtext" data-i18n="industries.calloutSubtext">
+            Tell us what your business does and we’ll help find the right commercial coverage for your operation.
           </p>
         </div>
 
-        <div class="industries-grid">
-          <button type="button" class="industry-card" id="industry-contractors" data-modal-type="industry" data-modal-id="contractors">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-contractors.jpg"
-                alt="Contractor in a hard hat cutting lumber at a wood-frame construction site"
-                data-i18n-alt="industries.items.contractors.alt"
-                width="490"
-                height="250"
-                fetchpriority="high"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.contractors.title">Contractors &amp; trades</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
-
-          <button type="button" class="industry-card" id="industry-trucking" data-modal-type="industry" data-modal-id="trucking">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-trucking.jpg"
-                alt="Commercial semi-truck traveling on a highway surrounded by trees"
-                data-i18n-alt="industries.items.trucking.alt"
-                width="489"
-                height="250"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.trucking.title">Trucking &amp; transportation</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
-
-          <button type="button" class="industry-card" id="industry-restaurants" data-modal-type="industry" data-modal-id="restaurants">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-restaurants.jpg"
-                alt="Restaurant staff member setting tables in a warm dining room"
-                data-i18n-alt="industries.items.restaurants.alt"
-                width="490"
-                height="250"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.restaurants.title">Restaurants &amp; hospitality</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
-
-          <button type="button" class="industry-card" id="industry-retail" data-modal-type="industry" data-modal-id="retail">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-retail.jpg"
-                alt="Retail business owner scanning an inventory package in a bright shop"
-                data-i18n-alt="industries.items.retail.alt"
-                width="490"
-                height="242"
-                loading="lazy"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.retail.title">Retail &amp; wholesale</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
-
-          <button type="button" class="industry-card" id="industry-real-estate" data-modal-type="industry" data-modal-id="real-estate">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-real-estate.jpg"
-                alt="Modern multi-family brick and siding residential investment building"
-                data-i18n-alt="industries.items.real-estate.alt"
-                width="488"
-                height="242"
-                loading="lazy"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.real-estate.title">Real estate &amp; property owners</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
-
-          <button type="button" class="industry-card" id="industry-professional" data-modal-type="industry" data-modal-id="professional">
-            <span class="industry-card__media">
-              <img
-                src="images/industry-professional.jpg"
-                alt="Business advisor consulting with a client in a modern office"
-                data-i18n-alt="industries.items.professional.alt"
-                width="490"
-                height="242"
-                loading="lazy"
-                decoding="async"
-              >
-            </span>
-            <span class="industry-card__footer">
-              <span class="industry-card__title" data-i18n="industries.items.professional.title">Professional services</span>
-              <span class="accent-arrow" aria-hidden="true">&#8599;</span>
-            </span>
-          </button>
+        <div class="cta-banner__actions">
+          <a class="btn btn--gold" href="get-a-quote.html" data-i18n="industries.calloutBtn">Get a Quote</a>
+          <a class="btn btn--outline-light" href="tel:+12013251786">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(201) 325-1786</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
-
-  <!-- Native Modal Dialog (closedby="any" + Safari fallback in js/main.js) -->
-  <dialog id="detail-modal" class="detail-modal" closedby="any" aria-labelledby="modal-title">
-    <div id="modal-media" class="detail-modal__media" hidden>
-      <img id="modal-media-img" alt="" width="490" height="250" fetchpriority="low">
-    </div>
-    <div class="detail-modal__body">
-      <div class="detail-modal__top">
-        <div>
-          <p class="detail-modal__eyebrow" id="modal-eyebrow" data-i18n="common.modalIndustryEyebrow">INDUSTRY OVERVIEW</p>
-          <h1 class="detail-modal__title" id="modal-title"></h1>
-        </div>
-        <form method="dialog">
-          <button
-            type="submit"
-            class="detail-modal__close-x"
-            autofocus
-            data-i18n-aria="common.closeModal"
-            aria-label="Close"
-          >
-            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-              <path d="M4.5 4.5l9 9M13.5 4.5l-9 9" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-            </svg>
-          </button>
-        </form>
-      </div>
-
-      <p class="detail-modal__text" id="modal-body"></p>
-
-      <div class="detail-modal__actions">
-        <form method="dialog">
-          <button type="submit" class="btn btn--ghost" data-i18n="common.closeModal">Close</button>
-        </form>
-        <a id="modal-quote-link" class="btn btn--primary" href="get-a-quote.html" data-i18n="common.getAQuoteTitleCase">
-          Get a Quote
-        </a>
-      </div>
-    </div>
-  </dialog>
 
   <footer class="site-footer" id="site-footer"></footer>
 

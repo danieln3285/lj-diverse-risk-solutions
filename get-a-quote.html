@@ -24,19 +24,55 @@
   <header class="site-header" id="site-header"></header>
 
   <main id="main-content">
-    <section class="page-section page-section--white" aria-labelledby="quote-heading">
+    <!-- 1. Crisp White Get a Quote Section (2-Column Desktop Split / Fast Mobile Stack) -->
+    <section class="contact-section" aria-labelledby="quote-heading">
       <div class="container split-form-grid">
-        <!-- Left Column: Intro Copy & Contractor Photo -->
-        <div>
-          <p class="eyebrow" data-i18n="quote.eyebrow">GET A QUOTE</p>
-          <h1 class="page-title" id="quote-heading" data-i18n="quote.headline">
+        <!-- Left Column: Intro Copy, What to Expect Hairline List & Job-Site Photo -->
+        <div class="contact-intro">
+          <p class="contact-intro__eyebrow" data-i18n="quote.eyebrow">GET A QUOTE</p>
+          <h1 class="contact-intro__title" id="quote-heading" data-i18n="quote.headline">
             Let’s find the right coverage.
           </h1>
-          <p class="lead" data-i18n="quote.subtext">
-            Tell us a little about your business and what you need. Our team can follow up to learn more about your operations and discuss available options.
+          <p class="contact-intro__subtext" data-i18n="quote.subtext">
+            Tell us a little about your business and what you need. Our team will follow up to learn more about your operations and walk through your options.
           </p>
 
-          <div class="photo-frame quote-aside__media">
+          <div class="expect-block">
+            <p class="expect-block__eyebrow" data-i18n="quote.expectEyebrow">WHAT TO EXPECT</p>
+            <ol class="expect-list">
+              <li class="expect-row">
+                <span class="expect-row__num" aria-hidden="true">01</span>
+                <div class="expect-row__copy">
+                  <span class="expect-row__label" data-i18n="quote.expect1Label">DIRECT REVIEW</span>
+                  <p class="expect-row__body" data-i18n="quote.expect1Body">
+                    A real advisor in New Jersey reviews your details—never sold to a call center.
+                  </p>
+                </div>
+              </li>
+
+              <li class="expect-row">
+                <span class="expect-row__num" aria-hidden="true">02</span>
+                <div class="expect-row__copy">
+                  <span class="expect-row__label" data-i18n="quote.expect2Label">MULTIPLE CARRIERS</span>
+                  <p class="expect-row__body" data-i18n="quote.expect2Body">
+                    We compare options across trusted commercial insurers to fit your work.
+                  </p>
+                </div>
+              </li>
+
+              <li class="expect-row">
+                <span class="expect-row__num" aria-hidden="true">03</span>
+                <div class="expect-row__copy">
+                  <span class="expect-row__label" data-i18n="quote.expect3Label">CLEAR OPTIONS</span>
+                  <p class="expect-row__body" data-i18n="quote.expect3Body">
+                    Plain-English or Español walkthrough of coverage and pricing, with zero pressure.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="photo-frame contact-desk-media">
             <img
               src="images/quote-contractor.jpg"
               alt="Contractor in a hard hat reviewing a clipboard with an insurance advisor"
@@ -49,8 +85,8 @@
           </div>
         </div>
 
-        <!-- Right Column: Quote Form (Preview Mode — Ready for Formspree / Web3Forms) -->
-        <div class="form-panel">
+        <!-- Right Column: Warm Cream Quote Form Panel (Preview Mode — Ready for Phase 2) -->
+        <div class="form-panel form-panel--contact">
           <!--
             TO CONNECT LIVE SUBMISSIONS LATER:
             - Formspree: set action="https://formspree.io/f/YOUR_FORM_ID" method="POST" and remove data-preview-form.
@@ -65,145 +101,195 @@
             data-preview-form
             data-confirmation-id="quote-confirmation"
           >
-            <div class="form-grid">
-              <div class="field">
-                <label for="quote-name">
-                  <span data-i18n="quote.fullName">Full name</span>
-                  <span class="field__req" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="quote-name"
-                  name="full_name"
-                  autocomplete="name"
-                  required
-                  placeholder="Your name"
-                  data-i18n-placeholder="quote.fullNamePlaceholder"
-                  data-error="quote-name-error"
-                >
-                <div id="quote-name-error" class="error-msg" data-i18n="validation.required">
-                  Please fill out this required field.
-                </div>
+            <!-- Sub-section 01: Your contact info -->
+            <div class="quote-step">
+              <div class="quote-step__head">
+                <span class="quote-step__num" aria-hidden="true">01</span>
+                <h2 class="quote-step__title" data-i18n="quote.step1Title">Your contact info</h2>
               </div>
 
-              <div class="field">
-                <label for="quote-business">
-                  <span data-i18n="quote.businessName">Business name</span>
-                  <span class="field__req" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="quote-business"
-                  name="business_name"
-                  autocomplete="organization"
-                  required
-                  placeholder="Business name"
-                  data-i18n-placeholder="quote.businessNamePlaceholder"
-                  data-error="quote-business-error"
-                >
-                <div id="quote-business-error" class="error-msg" data-i18n="validation.required">
-                  Please fill out this required field.
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="quote-email">
-                  <span data-i18n="quote.email">Email</span>
-                  <span class="field__req" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="email"
-                  id="quote-email"
-                  name="email"
-                  autocomplete="email"
-                  required
-                  placeholder="you@example.com"
-                  data-i18n-placeholder="quote.emailPlaceholder"
-                  data-error="quote-email-error"
-                >
-                <div id="quote-email-error" class="error-msg" data-i18n="validation.email">
-                  Please enter a valid email address (for example, you@example.com).
-                </div>
-              </div>
-
-              <div class="field">
-                <label for="quote-phone">
-                  <span data-i18n="quote.phone">Phone</span>
-                  <span class="field__req" aria-hidden="true">*</span>
-                </label>
-                <input
-                  type="tel"
-                  id="quote-phone"
-                  name="phone"
-                  autocomplete="tel"
-                  required
-                  placeholder="Phone number"
-                  data-i18n-placeholder="quote.phonePlaceholder"
-                  data-error="quote-phone-error"
-                >
-                <div id="quote-phone-error" class="error-msg" data-i18n="validation.required">
-                  Please fill out this required field.
-                </div>
-              </div>
-
-              <div class="form-grid__pair-weighted">
+              <div class="form-grid">
                 <div class="field">
-                  <label for="quote-state" data-i18n="quote.state">State</label>
+                  <label for="quote-name">
+                    <span data-i18n="quote.fullName">Full name</span>
+                    <span class="field__req" aria-hidden="true">*</span>
+                  </label>
                   <input
                     type="text"
-                    id="quote-state"
-                    name="state"
-                    autocomplete="address-level1"
-                    value="New Jersey"
-                    placeholder="New Jersey"
-                    data-i18n-placeholder="quote.statePlaceholder"
+                    id="quote-name"
+                    name="full_name"
+                    autocomplete="name"
+                    enterkeyhint="next"
+                    required
+                    placeholder="Your name"
+                    data-i18n-placeholder="quote.fullNamePlaceholder"
+                    data-error="quote-name-error"
                   >
+                  <div id="quote-name-error" class="error-msg" data-i18n="validation.required">
+                    Please fill out this required field.
+                  </div>
                 </div>
 
                 <div class="field">
-                  <label for="quote-industry" data-i18n="quote.industry">Industry</label>
-                  <select id="quote-industry" name="industry" data-error="quote-industry-error">
-                    <option value="" data-i18n="quote.industryPlaceholder">Select your industry</option>
-                    <option value="contractors" data-i18n="industries.items.contractors.title">Contractors &amp; trades</option>
-                    <option value="trucking" data-i18n="industries.items.trucking.title">Trucking &amp; transportation</option>
-                    <option value="restaurants" data-i18n="industries.items.restaurants.title">Restaurants &amp; hospitality</option>
-                    <option value="retail" data-i18n="industries.items.retail.title">Retail &amp; wholesale</option>
-                    <option value="real-estate" data-i18n="industries.items.real-estate.title">Real estate &amp; property owners</option>
-                    <option value="professional" data-i18n="industries.items.professional.title">Professional services</option>
-                    <option value="other" data-i18n="quote.industryOther">Other</option>
-                  </select>
-                  <div id="quote-industry-error" class="error-msg" data-i18n="validation.select">
-                    Please select an option from the list.
+                  <label for="quote-business">
+                    <span data-i18n="quote.businessName">Business name</span>
+                    <span class="field__req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="quote-business"
+                    name="business_name"
+                    autocomplete="organization"
+                    enterkeyhint="next"
+                    required
+                    placeholder="Business name"
+                    data-i18n-placeholder="quote.businessNamePlaceholder"
+                    data-error="quote-business-error"
+                  >
+                  <div id="quote-business-error" class="error-msg" data-i18n="validation.required">
+                    Please fill out this required field.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="quote-email">
+                    <span data-i18n="quote.email">Email</span>
+                    <span class="field__req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="quote-email"
+                    name="email"
+                    autocomplete="email"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    enterkeyhint="next"
+                    required
+                    placeholder="you@example.com"
+                    data-i18n-placeholder="quote.emailPlaceholder"
+                    data-error="quote-email-error"
+                  >
+                  <div id="quote-email-error" class="error-msg" data-i18n="validation.email">
+                    Please enter a valid email address (for example, you@example.com).
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="quote-phone">
+                    <span data-i18n="quote.phone">Phone</span>
+                    <span class="field__req" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="quote-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    enterkeyhint="next"
+                    required
+                    placeholder="Phone number"
+                    data-i18n-placeholder="quote.phonePlaceholder"
+                    data-error="quote-phone-error"
+                  >
+                  <div id="quote-phone-error" class="error-msg" data-i18n="validation.required">
+                    Please fill out this required field.
                   </div>
                 </div>
               </div>
+            </div>
 
-              <div class="field field--full">
-                <label for="quote-coverage" data-i18n="quote.coverage">Coverage needed</label>
-                <select id="quote-coverage" name="coverage_needed" data-error="quote-coverage-error">
-                  <option value="" data-i18n="quote.coveragePlaceholder">Select coverage</option>
-                  <option value="general-liability" data-i18n="solutions.items.general-liability.title">General liability</option>
-                  <option value="workers-compensation" data-i18n="solutions.items.workers-compensation.title">Workers’ compensation</option>
-                  <option value="commercial-auto" data-i18n="solutions.items.commercial-auto.title">Commercial auto</option>
-                  <option value="commercial-property" data-i18n="solutions.items.commercial-property.title">Commercial property</option>
-                  <option value="builders-risk" data-i18n="solutions.items.builders-risk.title">Builders risk</option>
-                  <option value="umbrella-excess" data-i18n="solutions.items.umbrella-excess.title">Umbrella &amp; excess</option>
-                  <option value="multiple" data-i18n="quote.coverageMultiple">Multiple / Not sure yet</option>
-                </select>
-                <div id="quote-coverage-error" class="error-msg" data-i18n="validation.select">
-                  Please select an option from the list.
-                </div>
+            <!-- Sub-section 02: Your business and coverage -->
+            <div class="quote-step quote-step--divided">
+              <div class="quote-step__head">
+                <span class="quote-step__num" aria-hidden="true">02</span>
+                <h2 class="quote-step__title" data-i18n="quote.step2Title">Your business and coverage</h2>
               </div>
 
-              <div class="field field--full">
-                <label for="quote-details" data-i18n="quote.details">Additional details</label>
-                <textarea
-                  id="quote-details"
-                  name="additional_details"
-                  rows="4"
-                  placeholder="Anything else we should know?"
-                  data-i18n-placeholder="quote.detailsPlaceholder"
-                ></textarea>
+              <div class="form-grid">
+                <div class="form-grid__pair-weighted">
+                  <div class="field">
+                    <label for="quote-state" data-i18n="quote.state">State</label>
+                    <input
+                      type="text"
+                      id="quote-state"
+                      name="state"
+                      autocomplete="address-level1"
+                      enterkeyhint="next"
+                      value="New Jersey"
+                      placeholder="New Jersey"
+                      data-i18n-placeholder="quote.statePlaceholder"
+                    >
+                  </div>
+
+                  <div class="field">
+                    <label for="quote-industry" data-i18n="quote.industry">Industry</label>
+                    <select id="quote-industry" name="industry" data-error="quote-industry-error">
+                      <option value="" data-i18n="quote.industryPlaceholder">Select your industry</option>
+                      <option value="contractors" data-i18n="industries.items.contractors.title">Contractors &amp; trades</option>
+                      <option value="trucking" data-i18n="industries.items.trucking.title">Trucking &amp; transportation</option>
+                      <option value="restaurants" data-i18n="industries.items.restaurants.title">Restaurants &amp; hospitality</option>
+                      <option value="retail" data-i18n="industries.items.retail.title">Retail &amp; wholesale</option>
+                      <option value="real-estate" data-i18n="industries.items.real-estate.title">Real estate &amp; property owners</option>
+                      <option value="professional" data-i18n="industries.items.professional.title">Professional services</option>
+                      <option value="other" data-i18n="quote.industryOther">Other</option>
+                    </select>
+                    <div id="quote-industry-error" class="error-msg" data-i18n="validation.select">
+                      Please select an option from the list.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Multi-Select Hairline Coverage Pill Checkboxes -->
+                <fieldset class="coverage-fieldset field--full" id="quote-coverage-group">
+                  <legend class="coverage-fieldset__legend" data-i18n="quote.coverage">Coverage needed</legend>
+                  <div class="coverage-pills">
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-general-liability" name="coverage[]" value="general-liability">
+                      <label class="coverage-pill" for="cov-general-liability" data-i18n="quote.coverages.general-liability">General liability</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-workers-compensation" name="coverage[]" value="workers-compensation">
+                      <label class="coverage-pill" for="cov-workers-compensation" data-i18n="quote.coverages.workers-compensation">Workers’ compensation</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-commercial-auto" name="coverage[]" value="commercial-auto">
+                      <label class="coverage-pill" for="cov-commercial-auto" data-i18n="quote.coverages.commercial-auto">Commercial auto</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-commercial-property" name="coverage[]" value="commercial-property">
+                      <label class="coverage-pill" for="cov-commercial-property" data-i18n="quote.coverages.commercial-property">Commercial property</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-builders-risk" name="coverage[]" value="builders-risk">
+                      <label class="coverage-pill" for="cov-builders-risk" data-i18n="quote.coverages.builders-risk">Builders risk</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-umbrella-excess" name="coverage[]" value="umbrella-excess">
+                      <label class="coverage-pill" for="cov-umbrella-excess" data-i18n="quote.coverages.umbrella-excess">Umbrella and excess</label>
+                    </div>
+
+                    <div class="coverage-pill__item">
+                      <input class="visually-hidden coverage-pill__input" type="checkbox" id="cov-not-sure" name="coverage[]" value="not-sure">
+                      <label class="coverage-pill" for="cov-not-sure" data-i18n="quote.coverages.not-sure">Not sure yet</label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <div class="field field--full">
+                  <label for="quote-details" data-i18n="quote.details">Additional details</label>
+                  <textarea
+                    id="quote-details"
+                    name="additional_details"
+                    rows="4"
+                    placeholder="Share anything helpful—number of trucks, employees, upcoming contract requirements, or target start date."
+                    data-i18n-placeholder="quote.detailsPlaceholder"
+                  ></textarea>
+                </div>
               </div>
             </div>
 
@@ -233,6 +319,33 @@
               </p>
             </div>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Compact Deep Navy Closing Band -->
+    <section class="cta-banner cta-banner--compact" aria-labelledby="quote-cta-heading">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__copy">
+          <h2 class="cta-banner__title" id="quote-cta-heading" data-i18n="quote.calloutTitle">
+            Prefer to talk through your quote?
+          </h2>
+          <p class="cta-banner__subtext" data-i18n="quote.calloutSubtext">
+            Call our office directly for quick answers in English or Español.
+          </p>
+        </div>
+
+        <div class="cta-banner__actions">
+          <a class="btn btn--gold" href="tel:+12013251786">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(201) 325-1786</span>
+          </a>
+          <a class="btn btn--outline-light" href="client-resources.html">
+            <span data-i18n="quote.calloutResourcesBtn">Already a client? Client Resources</span>
+            <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+          </a>
         </div>
       </div>
     </section>

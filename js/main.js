@@ -113,14 +113,8 @@
       populateDetailModal(activeModalContext.type, activeModalContext.id);
     }
 
-    // If contact textarea was auto-prefilled from Client Resources and untouched, update it
-    if (contactAutoTopic) {
-      const msgField = document.getElementById("contact-message");
-      if (msgField && msgField.dataset.autoPrefilled === "true") {
-        const prefillText = t(`resources.prefills.${contactAutoTopic}`);
-        if (prefillText) msgField.value = prefillText;
-      }
-    }
+    // Sync active Contact topic pill's dynamic helper note and textarea placeholder
+    syncContactTopicCopy();
   }
 
   /* ------------------------------------------------------------------------
@@ -177,7 +171,7 @@
               <button type="button" class="lang-toggle__btn" data-lang-choice="es" aria-pressed="false">ES</button>
             </div>
 
-            <a class="btn btn--primary btn--header" href="get-a-quote.html" data-i18n="nav.quote">Get a quote</a>
+            <a class="btn btn--primary btn--header" href="get-a-quote.html" data-i18n="nav.quote">Get a Quote</a>
 
             <button
               type="button"
@@ -235,7 +229,7 @@
             </ul>
 
             <div class="Drawer-cta">
-              <a class="btn btn--primary btn--full" href="get-a-quote.html" data-i18n="nav.quote">Get a quote</a>
+              <a class="btn btn--primary btn--full" href="get-a-quote.html" data-i18n="nav.quote">Get a Quote</a>
             </div>
 
             <div class="Drawer-foot">
@@ -427,7 +421,7 @@
         }
       }
       quoteLink.href = `get-a-quote.html?coverage=${encodeURIComponent(id)}`;
-      const btnText = t("solutions.modalQuoteBtn") || t("common.getAQuote") || "Get a quote";
+      const btnText = t("solutions.modalQuoteBtn") || t("common.getAQuote") || "Get a Quote";
       if (quoteLabel) quoteLabel.textContent = btnText;
       else quoteLink.textContent = btnText;
       if (mediaWrap) mediaWrap.hidden = true;
@@ -486,27 +480,62 @@
   }
 
   /* ------------------------------------------------------------------------
-     URL Pre-fill Helpers (Contact from Client Resources; Quote from Modals)
+     Contact Request Type Pills & URL Pre-fill Helpers
      ------------------------------------------------------------------------ */
+
+  const VALID_CONTACT_TOPICS = new Set(["general", "coi", "policy-change", "claim"]);
+
+  function syncContactTopicCopy() {
+    const requestTypeInput = document.getElementById("contact-request-type");
+    const noteEl = document.getElementById("contact-topic-note");
+    const messageEl = document.getElementById("contact-message");
+    if (!requestTypeInput) return;
+
+    const topic = VALID_CONTACT_TOPICS.has(contactAutoTopic) ? contactAutoTopic : "general";
+    const topicDict = t(`contact.topics.${topic}`);
+    if (!topicDict) return;
+
+    if (noteEl && topicDict.note) {
+      noteEl.textContent = topicDict.note;
+    }
+    if (messageEl && topicDict.placeholder) {
+      messageEl.setAttribute("placeholder", topicDict.placeholder);
+    }
+  }
+
+  function setContactTopic(topic) {
+    const resolved = VALID_CONTACT_TOPICS.has(topic) ? topic : "general";
+    contactAutoTopic = resolved;
+
+    const requestTypeInput = document.getElementById("contact-request-type");
+    if (requestTypeInput) {
+      requestTypeInput.value = resolved;
+    }
+
+    document.querySelectorAll("[data-topic-pill]").forEach((pill) => {
+      const isActive = pill.dataset.topicPill === resolved;
+      pill.setAttribute("aria-pressed", isActive ? "true" : "false");
+    });
+
+    syncContactTopicCopy();
+  }
 
   function initUrlPrefills() {
     const params = new URLSearchParams(window.location.search);
 
-    // Contact page: ?topic=coi | claim | policy-change
-    const topic = params.get("topic");
-    const contactMessage = document.getElementById("contact-message");
-    if (topic && contactMessage && t(`resources.prefills.${topic}`)) {
-      contactAutoTopic = topic;
-      contactMessage.value = t(`resources.prefills.${topic}`);
-      contactMessage.dataset.autoPrefilled = "true";
+    // Contact page: interactive request type pills + ?topic=coi | policy-change | claim
+    const topicPills = document.querySelectorAll("[data-topic-pill]");
+    if (topicPills.length) {
+      const topicParam = params.get("topic");
+      const initialTopic = VALID_CONTACT_TOPICS.has(topicParam) ? topicParam : "general";
 
-      contactMessage.addEventListener(
-        "input",
-        () => {
-          contactMessage.dataset.autoPrefilled = "false";
-        },
-        { once: true }
-      );
+      topicPills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          setContactTopic(pill.dataset.topicPill);
+        });
+      });
+
+      setContactTopic(initialTopic);
     }
 
     // Get a Quote page: ?industry=<key> and/or ?coverage=<key>
@@ -517,11 +546,40 @@
       if (hasOption) industrySelect.value = industryParam;
     }
 
-    const coverageParam = params.get("coverage");
-    const coverageSelect = document.getElementById("quote-coverage");
-    if (coverageParam && coverageSelect) {
-      const hasOption = Array.from(coverageSelect.options).some((opt) => opt.value === coverageParam);
-      if (hasOption) coverageSelect.value = coverageParam;
+    const coverageParams = params
+      .getAll("coverage")
+      .flatMap((v) => v.split(","))
+      .map((v) => v.trim())
+      .filter(Boolean);
+
+    if (coverageParams.length) {
+      const coverageCheckboxes = document.querySelectorAll('input[name="coverage[]"]');
+      if (coverageCheckboxes.length) {
+        let matchedAny = false;
+        coverageParams.forEach((rawVal) => {
+          const val = rawVal === "multiple" ? "not-sure" : rawVal;
+          const checkbox = document.querySelector(`input[name="coverage[]"][value="${CSS.escape(val)}"]`);
+          if (checkbox) {
+            checkbox.checked = true;
+            matchedAny = true;
+          }
+        });
+        if (matchedAny && window.innerWidth <= 920) {
+          const quoteForm = document.getElementById("quote-form");
+          if (quoteForm) {
+            requestAnimationFrame(() => {
+              quoteForm.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          }
+        }
+      } else {
+        const coverageSelect = document.getElementById("quote-coverage");
+        if (coverageSelect) {
+          const firstVal = coverageParams[0];
+          const hasOption = Array.from(coverageSelect.options).some((opt) => opt.value === firstVal);
+          if (hasOption) coverageSelect.value = firstVal;
+        }
+      }
     }
   }
 
@@ -649,12 +707,33 @@
   }
 
   /* ------------------------------------------------------------------------
+     Exclusive <details name="..."> Fallback (older browsers)
+     ------------------------------------------------------------------------ */
+
+  function initExclusiveAccordions() {
+    if (Object.hasOwn(HTMLDetailsElement.prototype, "name")) return;
+    document.addEventListener(
+      "toggle",
+      (event) => {
+        const details = event.target;
+        if (!(details instanceof HTMLDetailsElement) || !details.open || !details.hasAttribute("name")) return;
+        const name = CSS.escape(details.getAttribute("name"));
+        for (const other of document.querySelectorAll(`details[name="${name}"]`)) {
+          if (other !== details) other.open = false;
+        }
+      },
+      { capture: true }
+    );
+  }
+
+  /* ------------------------------------------------------------------------
      Bootstrap
      ------------------------------------------------------------------------ */
 
   function init() {
     renderSharedHeaderAndFooter();
     initDetailModals();
+    initExclusiveAccordions();
     initUrlPrefills();
     applyTranslations(currentLang);
     initForms();

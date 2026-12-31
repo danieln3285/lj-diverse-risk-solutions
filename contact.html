@@ -24,52 +24,68 @@
   <header class="site-header" id="site-header"></header>
 
   <main id="main-content">
-    <section class="page-section page-section--white" aria-labelledby="contact-heading">
+    <!-- 1. Crisp White Contact Section (2-Column Desktop Split / Clean Mobile Stack) -->
+    <section class="contact-section" aria-labelledby="contact-heading">
       <div class="container split-form-grid">
-        <!-- Left Column: Direct Contact Details & Photo -->
-        <div>
-          <p class="eyebrow" data-i18n="contact.eyebrow">CONTACT US</p>
-          <h1 class="page-title" id="contact-heading" data-i18n="contact.headline">
+        <!-- Left Column: Intro, Hairline Contact Directory & Advisor Desk Photo -->
+        <div class="contact-intro">
+          <p class="contact-intro__eyebrow" data-i18n="contact.eyebrow">CONTACT US</p>
+          <h1 class="contact-intro__title" id="contact-heading" data-i18n="contact.headline">
             Let’s talk about your business.
           </h1>
-          <p class="lead" data-i18n="contact.subtext">
-            Have a question about insurance? We’re here to help.
+          <p class="contact-intro__subtext" data-i18n="contact.subtext">
+            Need a certificate of insurance, a policy update, or answers on new coverage? Reach our New Jersey team directly.
           </p>
 
-          <div class="contact-details">
-            <div>
-              <span class="contact-detail__label" data-i18n="contact.callLabel">CALL US</span>
-              <a class="contact-detail__value" href="tel:+12013251786">(201) 325-1786</a>
+          <dl class="contact-directory">
+            <div class="contact-row">
+              <dt class="contact-row__label" data-i18n="contact.callLabel">CALL DIRECT</dt>
+              <dd class="contact-row__content">
+                <a class="contact-row__value" href="tel:+12013251786">(201) 325-1786</a>
+                <p class="contact-row__note" data-i18n="contact.callNote">
+                  Fastest for urgent job-site COIs and claims.
+                </p>
+              </dd>
             </div>
 
-            <div>
-              <span class="contact-detail__label" data-i18n="contact.emailLabel">EMAIL</span>
-              <a class="contact-detail__value" href="mailto:jmedina@ljdiverserisksolutions.com">
-                jmedina@ljdiverserisksolutions.com
-              </a>
+            <div class="contact-row">
+              <dt class="contact-row__label" data-i18n="contact.emailLabel">EMAIL</dt>
+              <dd class="contact-row__content">
+                <a class="contact-row__value contact-row__value--email" href="mailto:jmedina@ljdiverserisksolutions.com">
+                  jmedina@ljdiverserisksolutions.com
+                </a>
+                <p class="contact-row__note" data-i18n="contact.emailNote">
+                  Send contract requirements or policy questions directly.
+                </p>
+              </dd>
             </div>
 
-            <div>
-              <span class="contact-detail__label" data-i18n="contact.bilingualLabel">BILINGUAL SERVICE</span>
-              <span class="contact-detail__value" data-i18n="contact.bilingualValue">English &amp; Español</span>
+            <div class="contact-row">
+              <dt class="contact-row__label" data-i18n="contact.servingLabel">SERVING NEW JERSEY</dt>
+              <dd class="contact-row__content">
+                <span class="contact-row__value" data-i18n="contact.bilingualValue">English and Español</span>
+                <p class="contact-row__note" data-i18n="contact.servingNote">
+                  Direct support from a family-owned commercial agency.
+                </p>
+              </dd>
             </div>
-          </div>
+          </dl>
 
-          <div class="photo-frame contact-aside__media">
+          <div class="photo-frame contact-desk-media">
             <img
-              src="images/contact-advisor.jpg"
-              alt="Friendly insurance advisor smiling while talking with a business owner"
+              src="images/contact-desk.jpg"
+              alt="Commercial insurance advisor on the phone reviewing plans and policy documents at a desk"
               data-i18n-alt="contact.photoAlt"
-              width="732"
-              height="281"
+              width="1024"
+              height="640"
               fetchpriority="high"
               decoding="async"
             >
           </div>
         </div>
 
-        <!-- Right Column: Contact Form (Preview Mode — Ready for Formspree / Web3Forms) -->
-        <div class="form-panel">
+        <!-- Right Column: Warm Cream Contact Form Panel (Preview Mode — Ready for Phase 2) -->
+        <div class="form-panel form-panel--contact">
           <!--
             TO CONNECT LIVE SUBMISSIONS LATER:
             - Formspree: set action="https://formspree.io/f/YOUR_FORM_ID" method="POST" and remove data-preview-form.
@@ -84,6 +100,32 @@
             data-preview-form
             data-confirmation-id="contact-confirmation"
           >
+            <input type="hidden" id="contact-request-type" name="request_type" value="general">
+
+            <!-- Request Type Selector Pills -->
+            <div class="topic-selector">
+              <p class="topic-selector__label" id="contact-topic-label" data-i18n="contact.topicHeading">
+                What can we help with?
+              </p>
+              <div class="topic-pills" role="group" aria-labelledby="contact-topic-label">
+                <button type="button" class="topic-pill" data-topic-pill="general" aria-pressed="true" data-i18n="contact.topics.general.label">
+                  General question
+                </button>
+                <button type="button" class="topic-pill" data-topic-pill="coi" aria-pressed="false" data-i18n="contact.topics.coi.label">
+                  Request a COI
+                </button>
+                <button type="button" class="topic-pill" data-topic-pill="policy-change" aria-pressed="false" data-i18n="contact.topics.policy-change.label">
+                  Policy change
+                </button>
+                <button type="button" class="topic-pill" data-topic-pill="claim" aria-pressed="false" data-i18n="contact.topics.claim.label">
+                  Claim guidance
+                </button>
+              </div>
+              <p id="contact-topic-note" class="topic-helper" aria-live="polite">
+                Ask us anything about commercial coverage, renewals, or your current policy.
+              </p>
+            </div>
+
             <div class="form-grid">
               <div class="field">
                 <label for="contact-name">
@@ -95,6 +137,7 @@
                   id="contact-name"
                   name="full_name"
                   autocomplete="name"
+                  enterkeyhint="next"
                   required
                   placeholder="Your name"
                   data-i18n-placeholder="contact.fullNamePlaceholder"
@@ -112,6 +155,7 @@
                   id="contact-business"
                   name="business_name"
                   autocomplete="organization"
+                  enterkeyhint="next"
                   placeholder="Business name"
                   data-i18n-placeholder="contact.businessNamePlaceholder"
                 >
@@ -127,6 +171,10 @@
                   id="contact-email"
                   name="email"
                   autocomplete="email"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="next"
                   required
                   placeholder="you@example.com"
                   data-i18n-placeholder="contact.emailPlaceholder"
@@ -144,6 +192,7 @@
                   id="contact-phone"
                   name="phone"
                   autocomplete="tel"
+                  enterkeyhint="next"
                   placeholder="Phone number"
                   data-i18n-placeholder="contact.phonePlaceholder"
                 >
@@ -151,7 +200,7 @@
 
               <div class="field field--full">
                 <label for="contact-message">
-                  <span data-i18n="contact.message">How can we help?</span>
+                  <span data-i18n="contact.detailsLabel">Details</span>
                   <span class="field__req" aria-hidden="true">*</span>
                 </label>
                 <textarea
@@ -159,8 +208,8 @@
                   name="message"
                   rows="5"
                   required
-                  placeholder="Tell us how we can help."
-                  data-i18n-placeholder="contact.messagePlaceholder"
+                  aria-describedby="contact-topic-note"
+                  placeholder="Tell us about your business or what you have a question about."
                   data-error="contact-message-error"
                 ></textarea>
                 <div id="contact-message-error" class="error-msg" data-i18n="validation.required">
@@ -195,6 +244,33 @@
               </p>
             </div>
           </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Compact Deep Navy Closing Band -->
+    <section class="cta-banner cta-banner--compact" aria-labelledby="contact-cta-heading">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__copy">
+          <h2 class="cta-banner__title" id="contact-cta-heading" data-i18n="contact.calloutTitle">
+            Looking for a new policy quote?
+          </h2>
+          <p class="cta-banner__subtext" data-i18n="contact.calloutSubtext">
+            Share a few details about your operations and we’ll shop multiple carriers for you.
+          </p>
+        </div>
+
+        <div class="cta-banner__actions">
+          <a class="btn btn--gold" href="get-a-quote.html">
+            <span data-i18n="contact.calloutBtn">Get a Quote</span>
+            <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+          </a>
+          <a class="btn btn--outline-light" href="tel:+12013251786">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(201) 325-1786</span>
+          </a>
         </div>
       </div>
     </section>
